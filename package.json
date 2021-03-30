@@ -1,0 +1,80 @@
+{
+  "name": "@dworznik/fyi-url",
+  "version": "0.0.1",
+  "description": "Type-safe data encoding in query strings",
+  "engines": {
+    "node": ">= 10 <15"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rimraf coverage dist tmp",
+    "build": "ttsc -p tsconfig.release.json",
+    "build:watch": "tsc -w -p tsconfig.release.json",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src __tests__ --ext .ts"
+  },
+  "keywords": [
+    "typescript",
+    "fp-ts",
+    "io-ts",
+    "http"
+  ],
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "prettier --write",
+      "git add"
+    ]
+  },
+  "author": "Patryk Dwórznik",
+  "license": "MIT",
+  "homepage": "https://github.com/dworznik/fyi-url#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dworznik/fyi-url.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.0",
+    "@types/jest": "^26.0.13",
+    "@types/node": "^14.10.1",
+    "@typescript-eslint/eslint-plugin": "^4.1.0",
+    "@typescript-eslint/parser": "^4.1.0",
+    "@zerollup/ts-transform-paths": "^1.7.18",
+    "eslint": "^7.8.1",
+    "eslint-config-airbnb-base": "^14.2.0",
+    "eslint-config-prettier": "^8.1.0",
+    "eslint-plugin-import": "^2.22.0",
+    "eslint-plugin-jest": "^24.0.0",
+    "eslint-plugin-prettier": "^3.1.4",
+    "fetch-mock-jest": "^1.3.0",
+    "husky": "^6.0.0",
+    "jest": "^26.4.2",
+    "jest-extended": "^0.11.5",
+    "lint-staged": "^10.3.0",
+    "prettier": "^2.1.1",
+    "ts-jest": "^26.3.0",
+    "ts-node": "^9.0.0",
+    "tsutils": "^3.17.1",
+    "ttypescript": "^1.5.12",
+    "typescript": "^4.2.0"
+  },
+  "dependencies": {
+    "bn.js": "^5.2.0",
+    "fp-ts": "^2.10.0-rc.6",
+    "io-ts": "^2.2.16",
+    "js-base64": "^3.6.0",
+    "rlp": "^2.2.6"
+  }
+}
