@@ -26,3 +26,7 @@ export const decode: decode = type => flow(
   ), // TODO: convert string to ValidationError, now just let io-ts fail on the empty buffer
   chain(rlpDecode(type))
 )
+
+export * from 'types';
+export * from 'coder';
+export * from 'base64'

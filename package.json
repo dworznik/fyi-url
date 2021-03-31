@@ -1,11 +1,12 @@
 {
   "name": "@dworznik/fyi-url",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Type-safe data encoding in query strings",
   "engines": {
     "node": ">= 10 <15"
   },
   "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
   "files": [
     "dist"
   ],
