@@ -1,6 +1,6 @@
 {
   "name": "@dworznik/fyi-url",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Type-safe data encoding in query strings",
   "engines": {
     "node": ">= 10 <15"
